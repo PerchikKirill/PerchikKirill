@@ -1,4 +1,4 @@
-# Hi, I'm Kirill Lapshin 👋
+# Hi, I'm Kirill 👋
 
 I'm a frontend engineer working commercially since 2021. My recent work has focused on **Vue, Nuxt and TypeScript**, including staged framework migrations, frontend architecture and complex product interfaces. I also have commercial experience with React and Next.js.
 
@@ -6,7 +6,6 @@ I'm a frontend engineer working commercially since 2021. My recent work has focu
 
 - **[Referof](https://referof.ru/)** — a B2B customer loyalty platform. I developed its frontend, including the admin interface and Telegram and MAX Mini Apps.
 - **[OWHome](https://github.com/OWHome/app)** — a personal, AI-assisted open-source desktop application for monitoring OpenWrt home networks. Built with Vue 3, TypeScript, Vite and Nuxt UI, with a modular architecture. [Interactive demo](https://owhome.github.io/).
-- **[Snake Tracker](https://github.com/PerchikKirill/snake-tracker)** — a personal Nuxt project with [Vitest tests](https://github.com/PerchikKirill/snake-tracker/blob/main/tests/logic.test.ts) covering application logic.
 
 ### Skills
 
