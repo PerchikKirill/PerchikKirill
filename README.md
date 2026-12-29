@@ -4,8 +4,8 @@ I'm a frontend engineer working commercially since 2021. My recent work has focu
 
 ### Selected work
 
-- **[Referof](https://referof.ru/)** — a B2B customer loyalty platform. I developed its frontend, including the admin interface and Telegram and MAX Mini Apps.
-- **[Voronka](https://voronka.org/)** — my educational marketplace product. I worked on the frontend architecture, live page previews and checkout interfaces.
+- **[Referof](https://referof.ru/)** — co-founder and frontend developer of a B2B customer loyalty platform. I developed its frontend, including the admin interface and Telegram and MAX Mini Apps.
+- **[Voronka](https://voronka.org/)** — co-founder and frontend developer of a marketplace for educational products. I worked on the frontend architecture, live page previews and checkout interfaces.
 - **[OWHome](https://github.com/OWHome/app)** — a personal, AI-assisted open-source desktop application for monitoring OpenWrt home networks. Built with Vue 3, TypeScript, Vite and Nuxt UI, with a modular architecture. [Interactive demo](https://owhome.github.io/).
 
 ### Skills
